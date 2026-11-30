@@ -147,3 +147,4 @@ body:has(.hero-full) .site-header{position:absolute;top:0;left:0;right:0;z-index
 .farrow{grid-template-columns:64px 1fr;gap:12px}
 .farcover{width:64px;height:64px}
 }
+.break-link,.break-link a{overflow-wrap:anywhere}
