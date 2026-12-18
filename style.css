@@ -148,3 +148,11 @@ body:has(.hero-full) .site-header{position:absolute;top:0;left:0;right:0;z-index
 .farcover{width:64px;height:64px}
 }
 .break-link,.break-link a{overflow-wrap:anywhere}
+.cal-panel{margin:8px 0 20px;background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:0 10px 30px rgba(42,38,56,.06);overflow:hidden}
+.cal-inline{width:100%;min-height:720px;overflow:hidden}
+.cal-inline iframe,.cal-panel iframe{display:block;width:100%!important;max-width:100%;border:0;background:#fff}
+.cal-fallback{margin:8px 0 0}
+@media(max-width:760px){
+.cal-panel{border-radius:16px;margin-left:-8px;margin-right:-8px}
+.cal-inline{min-height:860px}
+}
