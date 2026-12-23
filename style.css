@@ -147,6 +147,13 @@ body:has(.hero-full) .site-header{position:absolute;top:0;left:0;right:0;z-index
 .farrow{grid-template-columns:64px 1fr;gap:12px}
 .farcover{width:64px;height:64px}
 }
+.legal-doc ul{padding-left:1.25em;margin:.6em 0 1em}
+.legal-doc li{margin:.5em 0}
+.legal-doc h2{font-size:1.45rem}
+.legal-cross{margin-top:2.2em;font-size:.95rem}
+.legal-cross a{margin-right:18px}
+.hallway-legal-links{margin:28px 0 0;font-size:.95rem;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px}
+.hallway-legal-links a{margin:0}
 .break-link,.break-link a{overflow-wrap:anywhere}
 .cal-panel{margin:8px 0 20px;background:#fff;border:1px solid var(--line);border-radius:22px;box-shadow:0 10px 30px rgba(42,38,56,.06);overflow:hidden}
 .cal-inline{width:100%;min-height:560px}
